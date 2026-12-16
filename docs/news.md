@@ -1,5 +1,9 @@
 # UBI News
 
+## [An OpenSearch plugin for Releval](https://releval.co/blog/releval-opensearch-plugin-1-0/) - December 12, 2026
+
+Find out how to capture User Behavior Insights data for queries and results in Releval using the new Releval OpenSearch plugin.
+
 ## [Elasticsearch plugin for UBI: Analyze user data in Kibana](https://www.elastic.co/search-labs/blog/elasticsearch-plugin-user-behavior-data-kibana) - September 26, 2025
 
 Discover how to capture user behavior data using the Elasticsearch plugin for UBI and build a custom dashboard in Kibana to analyze it. 
